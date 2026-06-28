@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthTrack | Dashboard</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>
+            <i class="fa-solid fa-heart-pulse"></i>
+            HealthTrack
+        </h2>
+
+        <ul>
+
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+
+            <li class="active"><a href="#"><i class="fa-solid fa-chart-simple"></i> Dashboard</a></li>
+
+            <li><a href="healthlog.html"><i class="fa-solid fa-notes-medical"></i> Health Log</a></li>
+
+            <li><a href="report.html"><i class="fa-solid fa-file-lines"></i> Reports</a></li>
+
+            <li><a href="accessibility.html"><i class="fa-solid fa-universal-access"></i> Accessibility</a></li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="content">
+
+        <h1>Dashboard</h1>
+
+        <p>Welcome to your personal health dashboard.</p>
+
+        <!-- Cards -->
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa-solid fa-user"></i>
+                <h3>Total Records</h3>
+                <h2 id="records">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>BMI</h3>
+                <h2 id="bmiResult">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-glass-water"></i>
+                <h3>Water Goal</h3>
+                <h2>2.5 L</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-person-running"></i>
+                <h3>Exercise</h3>
+                <h2>30 min</h2>
+            </div>
+
+        </div>
+
+        <!-- BMI Calculator -->
+
+        <section class="calculator">
+
+            <h2>BMI Calculator</h2>
+
+            <input type="number" id="height" placeholder="Height (cm)">
+
+            <input type="number" id="weight" placeholder="Weight (kg)">
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+
+            <h3 id="result">Your BMI: --</h3>
+
+        </section>
+
+        <!-- Health Tips -->
+
+        <section class="tips">
+
+            <h2>Today's Health Tips</h2>
+
+            <ul>
+
+                <li>💧 Drink at least 2–3 liters of water.</li>
+
+                <li>🥗 Eat more fruits and vegetables.</li>
+
+                <li>🏃 Exercise for 30 minutes.</li>
+
+                <li>😴 Sleep 7–8 hours daily.</li>
+
+                <li>😊 Reduce stress and stay positive.</li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
