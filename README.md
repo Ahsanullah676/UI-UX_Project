@@ -1,6 +1,4 @@
-Here is a **professional, clean, submission-ready `README.md`** for your HealthTrack project:
 
----
 
 # 🏥 HealthTrack — Personal Health Monitoring System
 
